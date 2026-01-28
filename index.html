@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>"/>
+  <title>Abdulrahman Zayed | Embedded Software Engineer</title>
+  <meta name="description" content="Embedded Software Engineer & Mechatronics Engineer. C/C++ programming, ARM microcontrollers, embedded systems development, and software testing."/>
+  <meta property="og:title" content="Abdulrahman Zayed | Embedded Software Engineer"/>
+  <meta property="og:description" content="Embedded Software Engineer portfolio showcasing embedded systems projects, microcontroller development, and testing expertise."/>
+  <meta property="og:type" content="website"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="pageLoader" class="page-loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="navId" class="navbar fixed-top navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <span class="brand-logo">AZ</span>
+        <span class="brand-name" data-en="Abdulrahman Zayed" data-ar="عبدالرحمن زايد">Abdulrahman Zayed</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about" data-en="About" data-ar="نبذة">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills" data-en="Skills" data-ar="المهارات">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience" data-en="Trainings" data-ar="التدريبات">Trainings</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education" data-en="Education" data-ar="التعليم">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services" data-en="Services" data-ar="الخدمات">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+        </ul>
+        <div class="nav-actions ms-lg-3">
+          <button id="langToggle" class="nav-action-btn" type="button" aria-label="Switch language">
+            <i class="fa-solid fa-language"></i>
+            <span class="lang-label" data-en="AR" data-ar="EN">AR</span>
+          </button>
+          <button id="themeToggle" class="nav-action-btn" type="button" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section - Dark Tech Style -->
+  <header id="home" class="hero-tech">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="container" style="max-width: 1400px; margin: 0 auto;">
+      <div class="hero-text hero-layout">
+        <div class="hero-content">
+          <p class="hero-tagline" data-en="&lt;Embedded Software Engineer /&gt;" data-ar="&lt;مهندس برمجيات مدمجة /&gt;">&lt;Embedded Software Engineer /&gt;</p>
+          <h1 class="hero-title">
+            <span class="hero-greeting" data-en="Hi, I'm" data-ar="مرحبًا، أنا">Hi, I'm</span>
+            <span class="hero-name" data-en="Abdulrahman Zayed" data-ar="عبدالرحمن زايد">Abdulrahman Zayed</span>
+            <span class="hero-typing" data-en="Embedded Software Engineer" data-ar="مهندس برمجيات مدمجة">Embedded Software Engineer</span>
+          </h1>
+          <p class="hero-subtitle" data-en="B.Sc. Mechatronics Engineering" data-ar="بكالوريوس هندسة الميكاترونكس">
+            B.Sc. Mechatronics Engineering
+          </p>
+          <p class="hero-description" data-en="Passionate Embedded Software Engineer with expertise in C/C++ programming, ARM microcontrollers, and embedded systems development. Skilled in software testing, problem-solving, and delivering innovative embedded solutions with a solid Mechatronics engineering foundation." data-ar="مهندس برمجيات مدمجة شغوف بخبرة في برمجة C/C++ ومتحكمات ARM وتطوير الأنظمة المدمجة. ماهر في اختبار البرمجيات وحل المشكلات وتقديم حلول مدمجة مبتكرة مع أساس هندسي متين في الميكاترونكس.">
+            Passionate Embedded Software Engineer with expertise in C/C++ programming, ARM microcontrollers, and embedded systems development. Skilled in software testing, problem-solving, and delivering innovative embedded solutions with a solid Mechatronics engineering foundation.
+          </p>
+          <div class="hero-cta">
+            <a href="https://drive.google.com/file/d/1zIBgHnBDO0FsK7kWjk1W3BbYtcte3_3J/view?usp=sharing" class="btn-hero-primary" target="_blank">
+              <span data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span>
+              <i class="fa-solid fa-download"></i>
+            </a>
+            <a href="#contact" class="btn-hero-secondary">
+              <span data-en="Contact Me" data-ar="تواصل معي">Contact Me</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </a>
+            <a href="https://github.com/abdulrhman2001" target="_blank" class="btn-hero-ghost">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/abdulrahman-zayed-9b090521a" target="_blank" class="btn-hero-ghost">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-avatar-container">
+            <div class="hero-avatar-glow"></div>
+            <div class="hero-avatar">
+              <img src="images/zayed.jpeg" alt="Abdulrahman Zayed"/>
+            </div>
+            <div class="hero-orbit">
+              <div class="orbit-icon" style="--delay: 0s;"><i class="fa-solid fa-microchip"></i></div>
+              <div class="orbit-icon" style="--delay: 1s;"><i class="fa-solid fa-gears"></i></div>
+              <div class="orbit-icon" style="--delay: 2s;"><i class="fa-solid fa-code"></i></div>
+              <div class="orbit-icon" style="--delay: 3s;"><i class="fa-solid fa-memory"></i></div>
+              <div class="orbit-icon" style="--delay: 4s;"><i class="fa-brands fa-git-alt"></i></div>
+              <div class="orbit-icon" style="--delay: 5s;"><i class="fa-solid fa-vial"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span data-en="Scroll Down" data-ar="مرر للأسفل">Scroll Down</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </header>
+
+  <!-- Stats Section - Portfolio Quick Facts -->
+  <section class="stats-section lux-bg" style="width: 100%;" id="stats">
+    <div class="container" style="max-width: 1400px; margin: 0 auto;">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <div class="stat-number count-up" data-target="3" data-suffix="+">0</div>
+            <div class="stat-label" data-en="Embedded Diplomas" data-ar="دبلومات أنظمة مدمجة">Embedded Diplomas</div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <div class="stat-number count-up" data-target="2" data-suffix="+">0</div>
+            <div class="stat-label" data-en="Microcontroller Platforms" data-ar="منصات متحكمات">Microcontroller Platforms</div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <div class="stat-number count-up" data-target="3.43" data-suffix="" data-decimals="2">0</div>
+            <div class="stat-label" data-en="GPA (Excellent)" data-ar="المعدل التراكمي (ممتاز)">GPA (Excellent)</div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card">
+            <div class="stat-number count-up" data-target="2024" data-suffix="">0</div>
+            <div class="stat-label" data-en="Graduation Year" data-ar="سنة التخرج">Graduation Year</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="premium_section about-section lux-bg" id="about">
+    <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="section-header reveal">
+        <span class="section-tag" data-en="ABOUT ME" data-ar="نبذة عني">ABOUT ME</span>
+        <h2 class="section-title lux-title" data-en="Embedded Software Engineer" data-ar="مهندس برمجيات مدمجة">Embedded Software Engineer</h2>
+        <p class="section-description lux-muted" data-en="Developing embedded systems with clean architecture and efficient firmware." data-ar="تطوير أنظمة مدمجة بهندسة نظيفة وبرمجيات ثابتة فعالة.">
+          Developing embedded systems with clean architecture and efficient firmware.
+        </p>
+      </div>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7 reveal-left">
+          <div class="lux-card p-4 rounded-4 about-card">
+            <h3 class="lux-title mb-3" data-en="Professional Summary" data-ar="الملخص المهني">Professional Summary</h3>
+            <p class="lux-muted mb-3" data-en="Embedded Software Engineer with strong expertise in C and C++ programming languages. Highly motivated Mechatronics Engineer with hands-on experience in microcontroller interfacing, ARM architecture, and embedded systems development. Skilled in manual and API testing, test case design, and defect tracking using tools like Postman, JIRA, and Git/GitHub." data-ar="مهندس برمجيات مدمجة مع خبرة قوية في لغات برمجة C و C++. مهندس ميكاترونكس متحمس لديه خبرة عملية في واجهة المتحكمات الدقيقة، هندسة ARM، وتطوير الأنظمة المدمجة. ماهر في الاختبار اليدوي واختبار API وتصميم حالات الاختبار وتتبع العيوب باستخدام أدوات مثل Postman و JIRA و Git/GitHub.">
+              Embedded Software Engineer with strong expertise in C and C++ programming languages. Highly motivated Mechatronics Engineer with hands-on experience in microcontroller interfacing, ARM architecture, and embedded systems development. Skilled in manual and API testing, test case design, and defect tracking using tools like Postman, JIRA, and Git/GitHub.
+            </p>
+            <p class="lux-muted mb-0" data-en="Graduated with B.Sc. in Mechatronics Engineering (GPA: 3.43 - Excellent). Strong foundation in problem-solving, SDLC/STLC understanding, and committed to continuous learning with the goal of delivering innovative embedded solutions." data-ar="تخرجت بدرجة بكالوريوس في هندسة الميكاترونكس (المعدل: 3.43 - ممتاز). أساس قوي في حل المشكلات وفهم SDLC/STLC وملتزم بالتعلم المستمر بهدف تقديم حلول مدمجة مبتكرة.">
+              Graduated with B.Sc. in Mechatronics Engineering (GPA: 3.43 - Excellent). Strong foundation in problem-solving, SDLC/STLC understanding, and committed to continuous learning with the goal of delivering innovative embedded solutions.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-5 reveal-right">
+          <div class="about-highlights">
+            <div class="lux-card p-4 rounded-4">
+              <h4 class="lux-title" data-en="Highlights" data-ar="أهم النقاط">Highlights</h4>
+              <ul class="highlight-list">
+                <li data-en="Embedded Systems Advanced Diploma (ARM, TivaC, AUTOSAR)" data-ar="دبلومة الأنظمة المدمجة المتقدمة (ARM, TivaC, AUTOSAR)">Embedded Systems Advanced Diploma (ARM, TivaC, AUTOSAR)</li>
+                <li data-en="Embedded Systems Standard Diploma (AVR, RTOS)" data-ar="دبلومة الأنظمة المدمجة الأساسية (AVR, RTOS)">Embedded Systems Standard Diploma (AVR, RTOS)</li>
+                <li data-en="Graduation Project: V2V Communication System (Excellent)" data-ar="مشروع التخرج: نظام اتصال المركبات V2V (ممتاز)">Graduation Project: V2V Communication System (Excellent)</li>
+              </ul>
+            </div>
+            <div class="lux-card p-4 rounded-4 mt-4">
+              <h4 class="lux-title" data-en="Location" data-ar="الموقع">Location</h4>
+              <p class="lux-muted mb-0" data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section class="tech-stack-section" id="tech">
+    <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="section-header reveal" style="text-align: center; margin-bottom: 3rem;">
+        <span class="section-tag" data-en="TECH STACK" data-ar="التقنيات">TECH STACK</span>
+        <h2 class="section-title" data-en="Tools & Technologies I Use" data-ar="أدوات وتقنيات أستخدمها">Tools & Technologies I Use</h2>
+        <p class="section-description" data-en="A quick look at the embedded technologies and tools I work with." data-ar="نظرة سريعة على تقنيات وأدوات الأنظمة المدمجة التي أعمل بها.">A quick look at the embedded technologies and tools I work with.</p>
+      </div>
+      <div class="tech-marquee">
+        <div class="tech-marquee-track">
+          <div class="tech-item"><i class="fa-solid fa-code"></i><span>C</span></div>
+          <div class="tech-item"><i class="fa-solid fa-code"></i><span>C++</span></div>
+          <div class="tech-item"><i class="fa-solid fa-microchip"></i><span>STM32</span></div>
+          <div class="tech-item"><i class="fa-solid fa-microchip"></i><span>AVR</span></div>
+          <div class="tech-item"><i class="fa-solid fa-microchip"></i><span>ARM</span></div>
+          <div class="tech-item"><i class="fa-solid fa-microchip"></i><span>ESP32</span></div>
+          <div class="tech-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+          <div class="tech-item"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+          <div class="tech-item"><i class="fa-solid fa-vial"></i><span>Postman</span></div>
+          <div class="tech-item"><i class="fa-solid fa-bug"></i><span>JIRA</span></div>
+          <div class="tech-item"><i class="fa-solid fa-gears"></i><span>Proteus</span></div>
+          <div class="tech-item"><i class="fa-solid fa-cube"></i><span>STM32CubeIDE</span></div>
+          <!-- Duplicate for seamless loop -->
+          <div class="tech-item"><i class="fa-solid fa-code"></i><span>C</span></div>
+          <div class="tech-item"><i class="fa-solid fa-code"></i><span>C++</span></div>
+          <div class="tech-item"><i class="fa-solid fa-microchip"></i><span>STM32</span></div>
+          <div class="tech-item"><i class="fa-solid fa-microchip"></i><span>AVR</span></div>
+          <div class="tech-item"><i class="fa-solid fa-microchip"></i><span>ARM</span></div>
+          <div class="tech-item"><i class="fa-solid fa-microchip"></i><span>ESP32</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Expertise -->
+  <section class="premium_section py-5 lux-bg" id="skills">
+    <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="section-header reveal">
+        <span class="section-tag" data-en="SKILLS & EXPERTISE" data-ar="المهارات والخبرة">SKILLS & EXPERTISE</span>
+        <h2 class="section-title lux-title" data-en="Practical Skills for Embedded Systems" data-ar="مهارات عملية للأنظمة المدمجة">Practical Skills for Embedded Systems</h2>
+        <p class="section-description lux-muted" data-en="Embedded systems development, software testing, and microcontroller programming expertise." data-ar="تطوير الأنظمة المدمجة واختبار البرمجيات وخبرة برمجة المتحكمات الدقيقة.">
+          Embedded systems development, software testing, and microcontroller programming expertise.
+        </p>
+      </div>
+
+      <div class="expert-metrics reveal">
+        <div class="expert-metric">
+          <div class="metric-number count-up" data-target="2" data-suffix="+">0</div>
+          <div class="metric-label" data-en="Programming Languages" data-ar="لغات البرمجة">Programming Languages</div>
+        </div>
+        <div class="expert-metric">
+          <div class="metric-number count-up" data-target="4" data-suffix="+">0</div>
+          <div class="metric-label" data-en="Testing Tools" data-ar="أدوات الاختبار">Testing Tools</div>
+        </div>
+        <div class="expert-metric">
+          <div class="metric-number count-up" data-target="3" data-suffix="+">0</div>
+          <div class="metric-label" data-en="MCU Platforms" data-ar="منصات المتحكمات">MCU Platforms</div>
+        </div>
+        <div class="expert-metric">
+          <div class="metric-number count-up" data-target="10" data-suffix="+">0</div>
+          <div class="metric-label" data-en="Tools & IDEs" data-ar="الأدوات وبيئات التطوير">Tools & IDEs</div>
+        </div>
+      </div>
+
+      <ul class="nav nav-pills lux-tabs mb-4 d-flex justify-content-center flex-wrap border-bottom border-1 reveal" id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="btn-link nav-link active fw-bold border-0" id="pills-Buying-tab" data-bs-toggle="pill" data-bs-target="#pills-Buying" type="button" role="tab">
+            🔧 <span data-en="Embedded Systems" data-ar="الأنظمة المدمجة">Embedded Systems</span>
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="btn-link nav-link fw-bold border-0" id="pills-Selling-tab" data-bs-toggle="pill" data-bs-target="#pills-Selling" type="button" role="tab">
+            ✅ <span data-en="Testing" data-ar="الاختبار">Testing</span>
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="btn-link nav-link fw-bold border-0" id="pills-Renting-tab" data-bs-toggle="pill" data-bs-target="#pills-Renting" type="button" role="tab">
+            🧰 <span data-en="Tools & IDEs" data-ar="الأدوات وبيئات التطوير">Tools & IDEs</span>
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="btn-link nav-link fw-bold border-0" id="pills-Investing-tab" data-bs-toggle="pill" data-bs-target="#pills-Investing" type="button" role="tab">
+            ⚙️ <span data-en="Engineering" data-ar="الهندسة">Engineering</span>
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content reveal" id="pills-tabContent">
+        <div class="tab-pane fade show active" id="pills-Buying" role="tabpanel">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <h3 class="lux-title"><span class="expert-number">01</span><span data-en="Embedded Systems Development" data-ar="تطوير الأنظمة المدمجة">Embedded Systems Development</span></h3>
+              <p class="lux-muted" data-en="Developing firmware and drivers using C/C++ for ARM and AVR microcontrollers." data-ar="تطوير البرمجيات الثابتة والتعريفات باستخدام C/C++ لمتحكمات ARM و AVR.">Developing firmware and drivers using C/C++ for ARM and AVR microcontrollers.</p>
+              <div class="lux-card p-3 rounded-4 mb-3">C and C++ Programming Languages</div>
+              <div class="lux-card p-3 rounded-4 mb-3">ARM Architecture (TM4C123 TivaC, STM32)</div>
+              <div class="lux-card p-3 rounded-4 mb-3">AVR Microcontrollers (Atmega32)</div>
+              <div class="lux-card p-3 rounded-4">Introduction to RTOS & AUTOSAR</div>
+            </div>
+            <div class="col-lg-6">
+              <div class="skill-visual">
+                <i class="fa-solid fa-microchip skill-visual-icon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="pills-Selling" role="tabpanel">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <h3 class="lux-title"><span class="expert-number">02</span><span data-en="Software Testing" data-ar="اختبار البرمجيات">Software Testing</span></h3>
+              <p class="lux-muted" data-en="Manual and API testing with structured test case design and defect tracking." data-ar="الاختبار اليدوي واختبار API مع تصميم حالات اختبار منظمة وتتبع العيوب.">Manual and API testing with structured test case design and defect tracking.</p>
+              <div class="lux-card p-3 rounded-4 mb-3">Manual, Functional & Exploratory Testing</div>
+              <div class="lux-card p-3 rounded-4 mb-3">API Testing (E2E with assertions)</div>
+              <div class="lux-card p-3 rounded-4 mb-3">SDLC & STLC Understanding</div>
+              <div class="lux-card p-3 rounded-4">ISTQB Foundation Knowledge</div>
+            </div>
+            <div class="col-lg-6">
+              <div class="skill-visual">
+                <i class="fa-solid fa-vial skill-visual-icon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="pills-Renting" role="tabpanel">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <h3 class="lux-title"><span class="expert-number">03</span><span data-en="Tools & IDEs" data-ar="الأدوات وبيئات التطوير">Tools & IDEs</span></h3>
+              <p class="lux-muted" data-en="Development tools, IDEs, and testing platforms for embedded systems." data-ar="أدوات التطوير وبيئات التطوير المتكاملة ومنصات الاختبار للأنظمة المدمجة.">Development tools, IDEs, and testing platforms for embedded systems.</p>
+              <div class="lux-card p-3 rounded-4 mb-3">STM32CubeIDE, Atmel Studio, VS Code</div>
+              <div class="lux-card p-3 rounded-4 mb-3">Proteus Simulation</div>
+              <div class="lux-card p-3 rounded-4 mb-3">Postman, JIRA, Swagger, Zephyr Scale</div>
+              <div class="lux-card p-3 rounded-4">Git, GitHub, Microsoft Office Suite</div>
+            </div>
+            <div class="col-lg-6">
+              <div class="skill-visual">
+                <i class="fa-solid fa-toolbox skill-visual-icon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="pills-Investing" role="tabpanel">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <h3 class="lux-title"><span class="expert-number">04</span><span data-en="Engineering Skills" data-ar="المهارات الهندسية">Engineering Skills</span></h3>
+              <p class="lux-muted" data-en="Mechatronics engineering background with PCB design and CAD skills." data-ar="خلفية في هندسة الميكاترونكس مع مهارات تصميم PCB والتصميم بمساعدة الحاسوب.">Mechatronics engineering background with PCB design and CAD skills.</p>
+              <div class="lux-card p-3 rounded-4 mb-3">PCB Design</div>
+              <div class="lux-card p-3 rounded-4 mb-3">SolidWorks & AutoCAD</div>
+              <div class="lux-card p-3 rounded-4 mb-3">Hardware Integration (Sensors, Actuators)</div>
+              <div class="lux-card p-3 rounded-4">System Diagnostics & Troubleshooting</div>
+            </div>
+            <div class="col-lg-6">
+              <div class="skill-visual">
+                <i class="fa-solid fa-gears skill-visual-icon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trainings & Courses Timeline -->
+  <section class="premium_section py-5 lux-bg" id="experience">
+    <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="section-header reveal">
+        <span class="section-tag" data-en="TRAININGS" data-ar="التدريبات">TRAININGS</span>
+        <h2 class="section-title lux-title" data-en="Trainings & Courses" data-ar="التدريبات والدورات">Trainings & Courses</h2>
+        <p class="section-description lux-muted" data-en="Professional development in embedded systems and software testing." data-ar="التطوير المهني في الأنظمة المدمجة واختبار البرمجيات.">
+          Professional development in embedded systems and software testing.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content lux-card p-4 rounded-4">
+            <div class="timeline-header">
+              <h3 class="lux-title mb-1" data-en="Software Testing Course" data-ar="دورة اختبار البرمجيات">Software Testing Course</h3>
+              <span class="timeline-duration" data-en="Nov 2024 – Current" data-ar="نوفمبر 2024 – حتى الآن">Nov 2024 – Current</span>
+            </div>
+            <p class="lux-muted mb-2" data-en="Instant Software Solution" data-ar="Instant Software Solution">
+              Instant Software Solution
+            </p>
+            <ul class="timeline-list">
+              <li data-en="ISTQB Foundation Level preparation" data-ar="التحضير لمستوى ISTQB الأساسي">ISTQB Foundation Level preparation</li>
+              <li data-en="Manual Testing methodologies" data-ar="منهجيات الاختبار اليدوي">Manual Testing methodologies</li>
+              <li data-en="Automation Testing fundamentals" data-ar="أساسيات الاختبار الآلي">Automation Testing fundamentals</li>
+              <li data-en="API Testing with Postman" data-ar="اختبار API باستخدام Postman">API Testing with Postman</li>
+              <li data-en="Performance Testing & SQL Report Testing" data-ar="اختبار الأداء واختبار تقارير SQL">Performance Testing & SQL Report Testing</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content lux-card p-4 rounded-4">
+            <div class="timeline-header">
+              <h3 class="lux-title mb-1" data-en="Embedded Systems Advanced Diploma" data-ar="دبلومة الأنظمة المدمجة المتقدمة">Embedded Systems Advanced Diploma</h3>
+              <span class="timeline-duration" data-en="Jan 2024 – Apr 2024" data-ar="يناير 2024 – أبريل 2024">Jan 2024 – Apr 2024</span>
+            </div>
+            <p class="lux-muted mb-2" data-en="Eng. Mohamed Tarek [Edges]" data-ar="م. محمد طارق [Edges]">
+              Eng. Mohamed Tarek [Edges]
+            </p>
+            <ul class="timeline-list">
+              <li data-en="ARM Architecture fundamentals" data-ar="أساسيات هندسة ARM">ARM Architecture fundamentals</li>
+              <li data-en="TM4C123 TivaC: GPIO, SysTick Timer, NVIC, UART drivers" data-ar="TM4C123 TivaC: GPIO, SysTick Timer, NVIC, UART">TM4C123 TivaC: GPIO, SysTick Timer, NVIC, UART drivers</li>
+              <li data-en="ARM Cortex-M4 Memory Protection Unit (MPU)" data-ar="وحدة حماية الذاكرة ARM Cortex-M4 (MPU)">ARM Cortex-M4 Memory Protection Unit (MPU)</li>
+              <li data-en="System exceptions & Supervisor Call (SVC)" data-ar="استثناءات النظام واستدعاء المشرف (SVC)">System exceptions & Supervisor Call (SVC)</li>
+              <li data-en="Introduction to AUTOSAR" data-ar="مقدمة في AUTOSAR">Introduction to AUTOSAR</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content lux-card p-4 rounded-4">
+            <div class="timeline-header">
+              <h3 class="lux-title mb-1" data-en="Embedded Systems Standard Diploma" data-ar="دبلومة الأنظمة المدمجة الأساسية">Embedded Systems Standard Diploma</h3>
+              <span class="timeline-duration" data-en="Aug 2021 – May 2022" data-ar="أغسطس 2021 – مايو 2022">Aug 2021 – May 2022</span>
+            </div>
+            <p class="lux-muted mb-2" data-en="Eng. Mohamed Zaghloul" data-ar="م. محمد زغلول">
+              Eng. Mohamed Zaghloul
+            </p>
+            <ul class="timeline-list">
+              <li data-en="C programming language and Embedded C" data-ar="لغة برمجة C و Embedded C">C programming language and Embedded C</li>
+              <li data-en="Atmega32 drivers implementation (layered architecture)" data-ar="تنفيذ تعريفات Atmega32 (البنية متعددة الطبقات)">Atmega32 drivers implementation (layered architecture)</li>
+              <li data-en="AVR Microcontroller interfacing" data-ar="واجهة متحكم AVR">AVR Microcontroller interfacing</li>
+              <li data-en="Introduction to RTOS" data-ar="مقدمة في RTOS">Introduction to RTOS</li>
+              <li data-en="Software Testing and Tooling" data-ar="اختبار البرمجيات والأدوات">Software Testing and Tooling</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section class="premium_section py-5 bg-premuim lux-bg" id="education" style="width: 100%;">
+    <div class="container text-center" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="pre_add mb-4">
+        <p class="border border-2 m-auto rounded-5 fw-bold shimmer" data-en="EDUCATION" data-ar="التعليم">EDUCATION</p>
+      </div>
+      <h1 class="reveal" data-en="Academic Background" data-ar="الخلفية الأكاديمية">Academic Background</h1>
+      <p class="max-650 mb-5 mt-4 m-auto reveal" data-en="Formal education supporting my embedded systems engineering career." data-ar="التعليم الرسمي الذي يدعم مسيرتي في هندسة الأنظمة المدمجة.">
+        Formal education supporting my embedded systems engineering career.
+      </p>
+    </div>
+
+    <div class="container mt-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion reveal" id="accordionExample">
+            <div class="accordion-item rounded-4 shadow mb-3 border-0 lux-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button rounded-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+                  <span data-en="B.Sc. in Mechatronics Engineering" data-ar="بكالوريوس هندسة ميكاترونكس">B.Sc. in Mechatronics Engineering</span>
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  <span data-en="Higher Technological Institute (HTI), 10th of Ramadan City — Sep 2019 to Jun 2024. GPA: 3.43 (Excellent). Graduation Project: Vehicle-to-Vehicle (V2V) Communication System — Grade: Excellent." data-ar="المعهد التكنولوجي العالي (HTI)، مدينة العاشر من رمضان — من سبتمبر 2019 إلى يونيو 2024. المعدل: 3.43 (ممتاز). مشروع التخرج: نظام اتصال المركبات (V2V) — التقدير: ممتاز.">
+                    Higher Technological Institute (HTI), 10th of Ramadan City — Sep 2019 to Jun 2024. GPA: 3.43 (Excellent). Graduation Project: Vehicle-to-Vehicle (V2V) Communication System — Grade: Excellent.
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item rounded-4 shadow mb-3 border-0 lux-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed rounded-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                  <span data-en="Trainings & Diplomas" data-ar="التدريبات والدبلومات">Trainings & Diplomas</span>
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  <ul class="education-list">
+                    <li data-en="Software Testing — Instant Software Solution (Nov 2024 - Current)" data-ar="اختبار البرمجيات — Instant Software Solution (نوفمبر 2024 - الحالي)">Software Testing — Instant Software Solution (Nov 2024 - Current)</li>
+                    <li data-en="Embedded Systems Advanced Diploma — Eng. Mohamed Tarek [Edges] (Jan 2024 – Apr 2024)" data-ar="دبلومة الأنظمة المدمجة المتقدمة — م. محمد طارق [Edges] (يناير 2024 – أبريل 2024)">Embedded Systems Advanced Diploma — Eng. Mohamed Tarek [Edges] (Jan 2024 – Apr 2024)</li>
+                    <li data-en="Embedded Systems Standard Diploma — Eng. Mohamed Zaghloul (Aug 2021 – May 2022)" data-ar="دبلومة الأنظمة المدمجة الأساسية — م. محمد زغلول (أغسطس 2021 – مايو 2022)">Embedded Systems Standard Diploma — Eng. Mohamed Zaghloul (Aug 2021 – May 2022)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item rounded-4 shadow mb-3 border-0 lux-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed rounded-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                  <span data-en="Languages" data-ar="اللغات">Languages</span>
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  <span data-en="Arabic (Mother Tongue) • English (B2 Level)" data-ar="العربية (اللغة الأم) • الإنجليزية (مستوى B2)">Arabic (Mother Tongue) • English (B2 Level)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item rounded-4 shadow mb-3 border-0 lux-card">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed rounded-4" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                  <span data-en="Graduation Project Details" data-ar="تفاصيل مشروع التخرج">Graduation Project Details</span>
+                </button>
+              </h2>
+              <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-start">
+                  <span data-en="Software: STM32CubeIDE, VS Code, Proteus • Hardware: Nucleo STM32F446RE, ESP32, Ultrasonic sensors, LCDs, IR sensors, Motor driver L298N, Buzzers, Bluetooth Modules, HMC5883L magnetometer, Batteries." data-ar="البرمجيات: STM32CubeIDE وVS Code وProteus • العتاد: Nucleo STM32F446RE وESP32 ومستشعرات فوق صوتية وشاشات LCD ومستشعرات IR ومشغل محرك L298N وصفارات ووحدات بلوتوث ومغناطيسية HMC5883L وبطاريات.">
+                    Software: STM32CubeIDE, VS Code, Proteus • Hardware: Nucleo STM32F446RE, ESP32, Ultrasonic sensors, LCDs, IR sensors, Motor driver L298N, Buzzers, Bluetooth Modules, HMC5883L magnetometer, Batteries.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Portfolio -->
+  <section class="projects-section py-5" id="projects">
+    <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="section-header text-center reveal">
+        <span class="section-tag" data-en="PORTFOLIO" data-ar="أعمالي">PORTFOLIO</span>
+        <h2 class="section-title" data-en="Featured Projects" data-ar="أبرز المشاريع">Featured Projects</h2>
+        <p class="section-description" data-en="Embedded systems and engineering projects showcasing my skills." data-ar="مشاريع الأنظمة المدمجة والهندسة التي تعرض مهاراتي.">Embedded systems and engineering projects showcasing my skills.</p>
+      </div>
+
+      <!-- Project Filter -->
+      <div class="project-filter reveal">
+        <button class="filter-btn active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+        <button class="filter-btn" data-filter="embedded" data-en="Embedded" data-ar="أنظمة مدمجة">Embedded</button>
+        <button class="filter-btn" data-filter="engineering" data-en="Engineering" data-ar="هندسة">Engineering</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: V2V Communication System (Featured) -->
+        <div class="project-card reveal featured" data-category="embedded engineering">
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fa-solid fa-car"></i>
+            </div>
+            <span class="project-type" data-en="Graduation Project" data-ar="مشروع التخرج">Graduation Project</span>
+            <span class="project-badge" data-en="Grade: Excellent" data-ar="التقدير: ممتاز">Grade: Excellent</span>
+          </div>
+          <div class="project-card-body">
+            <h3 class="project-title" data-en="V2V Communication System" data-ar="نظام اتصال المركبات V2V">V2V Communication System</h3>
+            <p class="project-subtitle" data-en="Vehicle-to-Vehicle Safety Communication System" data-ar="نظام اتصال السلامة بين المركبات">Vehicle-to-Vehicle Safety Communication System</p>
+            <p class="project-description" data-en="Developed an advanced Vehicle-to-Vehicle (V2V) communication system designed to improve road safety by enabling real-time communication between vehicles. Built using embedded systems with STM32 microcontrollers (Nucleo STM32F446RE) and ESP32 for wireless communication." data-ar="طورت نظام اتصال متقدم بين المركبات (V2V) مصمم لتحسين السلامة على الطرق من خلال تمكين الاتصال في الوقت الفعلي بين المركبات. مبني باستخدام أنظمة مدمجة مع متحكمات STM32 (Nucleo STM32F446RE) وESP32 للاتصال اللاسلكي.">
+              Developed an advanced Vehicle-to-Vehicle (V2V) communication system designed to improve road safety by enabling real-time communication between vehicles. Built using embedded systems with STM32 microcontrollers (Nucleo STM32F446RE) and ESP32 for wireless communication.
+            </p>
+            <div class="project-tech">
+              <span>STM32F446RE</span>
+              <span>ESP32</span>
+              <span>C/C++</span>
+              <span>STM32CubeIDE</span>
+              <span>Proteus</span>
+            </div>
+            <ul class="project-features">
+              <li data-en="Blind Spot Detection: Detects nearby vehicles and sends alerts" data-ar="كشف النقاط العمياء: يكتشف المركبات القريبة ويرسل تنبيهات">Blind Spot Detection: Detects nearby vehicles and sends alerts</li>
+              <li data-en="Don't Pass Warning: Warns if oncoming traffic detected" data-ar="تحذير عدم التجاوز: يحذر إذا تم الكشف عن حركة مرور قادمة">Don't Pass Warning: Warns if oncoming traffic detected</li>
+              <li data-en="Forward Collision Warning: Alerts to slow down if approaching fast" data-ar="تحذير الاصطدام الأمامي: ينبه للإبطاء عند الاقتراب السريع">Forward Collision Warning: Alerts to slow down if approaching fast</li>
+              <li data-en="Lane Tracking & Obstacle Avoidance" data-ar="تتبع المسار وتجنب العوائق">Lane Tracking & Obstacle Avoidance</li>
+            </ul>
+          </div>
+          <div class="project-card-footer">
+            <a href="#" class="project-link"><i class="fa-solid fa-file-pdf"></i> <span data-en="Documentation" data-ar="التوثيق">Documentation</span></a>
+          </div>
+        </div>
+
+        <!-- Project 2: V2V Hardware Components -->
+        <div class="project-card reveal" data-category="embedded engineering">
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <span class="project-type" data-en="Hardware Integration" data-ar="تكامل العتاد">Hardware Integration</span>
+          </div>
+          <div class="project-card-body">
+            <h3 class="project-title" data-en="V2V Hardware System" data-ar="نظام عتاد V2V">V2V Hardware System</h3>
+            <p class="project-subtitle" data-en="Sensors & Communication Modules Integration" data-ar="تكامل المستشعرات ووحدات الاتصال">Sensors & Communication Modules Integration</p>
+            <p class="project-description" data-en="Designed and integrated multiple hardware components for the V2V system including sensor interfaces, motor control, and wireless communication modules. Implemented driver code for various peripherals." data-ar="صممت ودمجت مكونات عتاد متعددة لنظام V2V بما في ذلك واجهات المستشعرات والتحكم في المحركات ووحدات الاتصال اللاسلكي. نفذت كود التعريفات لمختلف الطرفيات.">
+              Designed and integrated multiple hardware components for the V2V system including sensor interfaces, motor control, and wireless communication modules. Implemented driver code for various peripherals.
+            </p>
+            <div class="project-tech">
+              <span>Ultrasonic Sensors</span>
+              <span>IR Sensors</span>
+              <span>L298N Motor Driver</span>
+              <span>LCDs</span>
+              <span>Bluetooth Modules</span>
+              <span>HMC5883L</span>
+            </div>
+            <ul class="project-features">
+              <li data-en="Ultrasonic sensor interfacing for distance measurement" data-ar="واجهة المستشعرات فوق الصوتية لقياس المسافة">Ultrasonic sensor interfacing for distance measurement</li>
+              <li data-en="IR sensors for obstacle detection" data-ar="مستشعرات IR للكشف عن العوائق">IR sensors for obstacle detection</li>
+              <li data-en="HMC5883L magnetometer for direction sensing" data-ar="مغناطيسية HMC5883L لاستشعار الاتجاه">HMC5883L magnetometer for direction sensing</li>
+              <li data-en="Motor driver integration for vehicle control" data-ar="تكامل مشغل المحرك للتحكم في المركبة">Motor driver integration for vehicle control</li>
+            </ul>
+          </div>
+          <div class="project-card-footer">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> <span data-en="Code" data-ar="الكود">Code</span></a>
+          </div>
+        </div>
+
+        <!-- Project 3: AVR Microcontroller Drivers -->
+        <div class="project-card reveal" data-category="embedded">
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fa-solid fa-memory"></i>
+            </div>
+            <span class="project-type" data-en="Embedded Systems" data-ar="أنظمة مدمجة">Embedded Systems</span>
+          </div>
+          <div class="project-card-body">
+            <h3 class="project-title" data-en="Atmega32 Drivers" data-ar="تعريفات Atmega32">Atmega32 Drivers</h3>
+            <p class="project-subtitle" data-en="Layered Architecture Driver Implementation" data-ar="تنفيذ التعريفات بالبنية متعددة الطبقات">Layered Architecture Driver Implementation</p>
+            <p class="project-description" data-en="Implementation of Atmega32 peripheral drivers using layered architecture approach. Developed during Embedded Systems Standard Diploma covering GPIO, timers, UART, SPI, I2C, and ADC interfaces." data-ar="تنفيذ تعريفات طرفيات Atmega32 باستخدام نهج البنية متعددة الطبقات. تم تطويرها خلال دبلومة الأنظمة المدمجة الأساسية وتغطي GPIO والمؤقتات وUART وSPI وI2C وADC.">
+              Implementation of Atmega32 peripheral drivers using layered architecture approach. Developed during Embedded Systems Standard Diploma covering GPIO, timers, UART, SPI, I2C, and ADC interfaces.
+            </p>
+            <div class="project-tech">
+              <span>C</span>
+              <span>Atmega32</span>
+              <span>Atmel Studio</span>
+              <span>AVR</span>
+              <span>Layered Architecture</span>
+            </div>
+            <ul class="project-features">
+              <li data-en="GPIO driver with configurable pins" data-ar="تعريف GPIO مع دبابيس قابلة للتكوين">GPIO driver with configurable pins</li>
+              <li data-en="Timer/Counter modules implementation" data-ar="تنفيذ وحدات المؤقت/العداد">Timer/Counter modules implementation</li>
+              <li data-en="Serial communication (UART, SPI, I2C)" data-ar="الاتصال التسلسلي (UART, SPI, I2C)">Serial communication (UART, SPI, I2C)</li>
+              <li data-en="ADC for analog signal reading" data-ar="ADC لقراءة الإشارات التناظرية">ADC for analog signal reading</li>
+            </ul>
+          </div>
+          <div class="project-card-footer">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> <span data-en="Code" data-ar="الكود">Code</span></a>
+          </div>
+        </div>
+
+        <!-- Project 4: ARM TivaC Drivers -->
+        <div class="project-card reveal" data-category="embedded">
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fa-solid fa-gears"></i>
+            </div>
+            <span class="project-type" data-en="Embedded Systems" data-ar="أنظمة مدمجة">Embedded Systems</span>
+          </div>
+          <div class="project-card-body">
+            <h3 class="project-title" data-en="TM4C123 TivaC Drivers" data-ar="تعريفات TM4C123 TivaC">TM4C123 TivaC Drivers</h3>
+            <p class="project-subtitle" data-en="ARM Cortex-M4 Driver Development" data-ar="تطوير تعريفات ARM Cortex-M4">ARM Cortex-M4 Driver Development</p>
+            <p class="project-description" data-en="Development of drivers for TM4C123 TivaC microcontroller based on ARM Cortex-M4 architecture. Includes GPIO, SysTick Timer, NVIC, UART, and Memory Protection Unit (MPU) implementations." data-ar="تطوير تعريفات لمتحكم TM4C123 TivaC المبني على هندسة ARM Cortex-M4. يشمل GPIO وSysTick Timer وNVIC وUART ووحدة حماية الذاكرة (MPU).">
+              Development of drivers for TM4C123 TivaC microcontroller based on ARM Cortex-M4 architecture. Includes GPIO, SysTick Timer, NVIC, UART, and Memory Protection Unit (MPU) implementations.
+            </p>
+            <div class="project-tech">
+              <span>C</span>
+              <span>ARM Cortex-M4</span>
+              <span>TM4C123</span>
+              <span>NVIC</span>
+              <span>MPU</span>
+            </div>
+            <ul class="project-features">
+              <li data-en="GPIO driver for TivaC platform" data-ar="تعريف GPIO لمنصة TivaC">GPIO driver for TivaC platform</li>
+              <li data-en="SysTick Timer & interrupts" data-ar="SysTick Timer والمقاطعات">SysTick Timer & interrupts</li>
+              <li data-en="ARM CortexM4 NVIC configuration" data-ar="تكوين ARM CortexM4 NVIC">ARM CortexM4 NVIC configuration</li>
+              <li data-en="Memory Protection Unit (MPU) setup" data-ar="إعداد وحدة حماية الذاكرة (MPU)">Memory Protection Unit (MPU) setup</li>
+            </ul>
+          </div>
+          <div class="project-card-footer">
+            <a href="#" class="project-link"><i class="fa-brands fa-github"></i> <span data-en="Code" data-ar="الكود">Code</span></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact_section premium_section py-5 lux-bg" id="contact" style="width: 100%;">
+    <div class="container d-flex flex-column justify-content-center align-items-center text-center" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="pre_add mb-4 reveal">
+        <p class="border border-2 m-auto rounded-5 fw-bold shimmer lux-pill" data-en="CONTACT" data-ar="تواصل">CONTACT</p>
+      </div>
+      <h1 class="reveal" data-en="Let's Connect" data-ar="لنتواصل">Let's Connect</h1>
+      <p class="max-650 mt-3 mb-5 reveal" data-en="Open to embedded software engineering opportunities. Let's build innovative solutions together." data-ar="متاح لفرص هندسة البرمجيات المدمجة. لنبني حلولاً مبتكرة معًا.">Open to embedded software engineering opportunities. Let's build innovative solutions together.</p>
+    </div>
+
+    <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="contact-shell">
+        <div class="reveal-left">
+          <div class="contact-card mb-3">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="contact-title" data-en="Phone" data-ar="الهاتف">Phone</div>
+              <div class="contact-note" data-en="Available upon request" data-ar="متاح عند الطلب">Available upon request</div>
+              <div class="contact-value">+20 106 104 2612</div>
+            </div>
+          </div>
+          <div class="contact-card mb-3">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <div class="contact-title" data-en="Email" data-ar="البريد الإلكتروني">Email</div>
+              <div class="contact-note" data-en="Best way to reach me" data-ar="أفضل طريقة للتواصل">Best way to reach me</div>
+              <div class="contact-value">abdulrhmanzayed2001@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-card mb-3">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div>
+              <div class="contact-title" data-en="LinkedIn" data-ar="لينكدإن">LinkedIn</div>
+              <div class="contact-note" data-en="Professional profile" data-ar="الملف المهني">Professional profile</div>
+              <div class="contact-value">linkedin.com/in/abdulrahman-zayed-9b090521a</div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <div class="contact-title" data-en="GitHub" data-ar="جيت هب">GitHub</div>
+              <div class="contact-note" data-en="Code & repositories" data-ar="الكود والمستودعات">Code & repositories</div>
+              <div class="contact-value">github.com/abdulrhman2001</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <div class="contact-form-container lux-card">
+            <h3 class="contact-form-title" data-en="Send a Message" data-ar="أرسل رسالة">Send a Message</h3>
+            <p class="contact-form-subtitle" data-en="Tell me about your embedded systems project or opportunity." data-ar="أخبرني عن مشروع الأنظمة المدمجة أو الفرصة.">Tell me about your embedded systems project or opportunity.</p>
+            <form id="contactForm" novalidate>
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <input type="text" class="form-input" id="firstName" placeholder=" " required>
+                    <label for="firstName" class="form-label" data-en="First Name" data-ar="الاسم الأول">First Name</label>
+                    <div class="form-error" data-en="Please enter your first name" data-ar="يرجى إدخال الاسم الأول">Please enter your first name</div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <input type="text" class="form-input" id="lastName" placeholder=" " required>
+                    <label for="lastName" class="form-label" data-en="Last Name" data-ar="اسم العائلة">Last Name</label>
+                    <div class="form-error" data-en="Please enter your last name" data-ar="يرجى إدخال اسم العائلة">Please enter your last name</div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-group">
+                <input type="email" class="form-input" id="email" placeholder=" " required>
+                <label for="email" class="form-label" data-en="Email Address" data-ar="البريد الإلكتروني">Email Address</label>
+                <div class="form-error" data-en="Please enter a valid email address" data-ar="يرجى إدخال بريد إلكتروني صحيح">Please enter a valid email address</div>
+              </div>
+              <div class="form-group">
+                <input type="tel" class="form-input" id="phone" placeholder=" ">
+                <label for="phone" class="form-label" data-en="Phone Number (Optional)" data-ar="رقم الهاتف (اختياري)">Phone Number (Optional)</label>
+              </div>
+              <div class="form-group">
+                <select class="form-select" id="subject" required>
+                  <option value="" data-en="Select a subject" data-ar="اختر الموضوع">Select a subject</option>
+                  <option value="role" data-en="Embedded Software Role" data-ar="فرصة عمل في البرمجيات المدمجة">Embedded Software Role</option>
+                  <option value="project" data-en="Project Collaboration" data-ar="تعاون في مشروع">Project Collaboration</option>
+                  <option value="testing" data-en="Software Testing Inquiry" data-ar="استفسار اختبار البرمجيات">Software Testing Inquiry</option>
+                  <option value="general" data-en="General Inquiry" data-ar="استفسار عام">General Inquiry</option>
+                </select>
+                <div class="form-error" data-en="Please select a subject" data-ar="يرجى اختيار موضوع">Please select a subject</div>
+              </div>
+              <div class="form-group">
+                <textarea class="form-input form-textarea" id="message" placeholder=" " required></textarea>
+                <label for="message" class="form-label" data-en="Your Message" data-ar="رسالتك">Your Message</label>
+                <div class="form-error" data-en="Please enter your message" data-ar="يرجى إدخال رسالتك">Please enter your message</div>
+              </div>
+              <div class="form-success" id="formSuccess">
+                <i class="fa-solid fa-check-circle me-2"></i>
+                <span data-en="Thank you! Your message has been sent successfully." data-ar="شكرًا لك! تم إرسال رسالتك بنجاح.">Thank you! Your message has been sent successfully.</span>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="submit-btn">
+                  <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                  <i class="fa-solid fa-paper-plane ms-2"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="premium_section py-5 lux-bg" id="services" style="width: 100%;">
+    <div class="container text-center" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="pre_add mb-4">
+        <p class="border border-2 m-auto rounded-5 fw-bold shimmer lux-pill" data-en="SERVICES" data-ar="الخدمات">SERVICES</p>
+      </div>
+      <h1 class="reveal lux-title" data-en="What I Offer" data-ar="ما الذي أقدمه">What I Offer</h1>
+      <p class="lux-muted mb-5 reveal" data-en="Embedded systems services based on hands-on project experience." data-ar="خدمات أنظمة مدمجة مبنية على خبرة عملية في المشاريع.">Embedded systems services based on hands-on project experience.</p>
+
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="lux-card p-4 rounded-4 h-100">
+            <div class="service-icon mb-3"><i class="fa-solid fa-microchip"></i></div>
+            <h4 class="lux-title" data-en="Embedded Systems Development" data-ar="تطوير الأنظمة المدمجة">Embedded Systems Development</h4>
+            <p class="lux-muted mb-0" data-en="Firmware development and driver implementation using C/C++ for ARM and AVR microcontrollers." data-ar="تطوير البرمجيات الثابتة وتنفيذ التعريفات باستخدام C/C++ لمتحكمات ARM وAVR.">
+              Firmware development and driver implementation using C/C++ for ARM and AVR microcontrollers.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 reveal" style="transition-delay: 0.1s;">
+          <div class="lux-card p-4 rounded-4 h-100">
+            <div class="service-icon mb-3"><i class="fa-solid fa-gears"></i></div>
+            <h4 class="lux-title" data-en="Hardware Integration" data-ar="تكامل العتاد">Hardware Integration</h4>
+            <p class="lux-muted mb-0" data-en="Sensor interfacing, motor control, and communication module integration for embedded projects." data-ar="واجهة المستشعرات والتحكم في المحركات وتكامل وحدات الاتصال للمشاريع المدمجة.">
+              Sensor interfacing, motor control, and communication module integration for embedded projects.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 reveal" style="transition-delay: 0.2s;">
+          <div class="lux-card p-4 rounded-4 h-100">
+            <div class="service-icon mb-3"><i class="fa-solid fa-vial"></i></div>
+            <h4 class="lux-title" data-en="Software Testing" data-ar="اختبار البرمجيات">Software Testing</h4>
+            <p class="lux-muted mb-0" data-en="Manual and API testing with test case design, defect tracking, and comprehensive documentation." data-ar="اختبار يدوي وAPI مع تصميم حالات الاختبار وتتبع العيوب والتوثيق الشامل.">
+              Manual and API testing with test case design, defect tracking, and comprehensive documentation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="final_section" style="width: 100%;">
+    <div class="container" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div class="d-flex justify-content-between align-items-center pb-4 border-bottom border-light flex-wrap">
+        <div>
+          <h2 class="mb-0" data-en="Abdulrahman Zayed" data-ar="عبدالرحمن زايد">Abdulrahman Zayed</h2>
+        </div>
+        <div>
+          <h6 class="mb-0" data-en="© 2026 Abdulrahman Zayed. All rights reserved." data-ar="© 2026 عبدالرحمن زايد. جميع الحقوق محفوظة.">© 2026 Abdulrahman Zayed. All rights reserved.</h6>
+        </div>
+        <div class="footer-social">
+          <a target="_blank" href="https://www.linkedin.com/in/abdulrahman-zayed-9b090521a"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a target="_blank" href="https://github.com/abdulrhman2001"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="text-center pt-4">
+        <div class="footer-credit">
+          <span data-en="Made by" data-ar="تم التصميم بواسطة">Made by</span>
+          <span class="footer-credit-name" data-en="Eng. Abdulrahman Mohamed Zayed" data-ar="م. عبدالرحمن محمد زايد">Eng. Abdulrahman Mohamed Zayed</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
